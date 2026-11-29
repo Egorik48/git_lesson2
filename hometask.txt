@@ -31,3 +31,14 @@ index e9cafd9..4622f57 100644
 -   === ===
 +  ==== ====
 + ===== =====
+
+
+Комментарии из удалённого репозитория:
+Merge branch 'buttons' into demo
+fix readme
+dots
+README added
+Merge branch 'boots' into release
+boots
+heat added
+init
